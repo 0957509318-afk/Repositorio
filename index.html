@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="covid19, pandemia, salud, impacto social"> 
+    <meta name="description" content="Página sobre el impacto del COVID-19 en la sociedad.">
+    <title>Impacto del COVID-19 en la Sociedad</title>
+
+    <style>
+        body {
+            background-color: rgb(62, 163, 221);
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header img {
+            width: 100%;
+            height: auto;
+        }
+
+        nav {
+            background-color: #004b7a;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background: #ffffffd0;
+            border-radius: 10px;
+        }
+
+        section {
+            display: none;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #003d63;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <section>
+        <img src="img/banner.jpeg" alt="Banner del COVID-19">
+        <h1 style="text-align:center; color:white;">Impacto del COVID-19 en la Sociedad</h1>
+    </section>
+
+    <nav aria-label="Menú principal">
+        <a href="#" onclick="mostrar('introduccion')">Inicio</a>
+        <a href="#" onclick="mostrar('Noticias')">Noticias</a>
+        <a href="#" onclick="mostrar('Mortandad')">Mortandad</a>
+    </nav>
+</header>
+
+<main>
+    <section id="introduccion" class="active">
+        <h2>Introducción</h2>
+        <p>
+            El COVID-19 ha tenido un impacto significativo en la sociedad a nivel global. Desde su aparición a finales de 2019, el virus afectó la salud pública, la economía, la educación y la vida cotidiana.
+        </p>
+        <p>
+            Las medidas adoptadas para frenar su propagación —como confinamientos, distanciamiento social y uso de mascarillas— cambiaron la forma en que las personas trabajan y viven. La pandemia también reveló desigualdades en el acceso a la salud y aceleró el uso de tecnologías digitales.
+        </p>
+
+        <p>
+            El impacto psicológico fue otro aspecto notable. Millones de personas experimentaron ansiedad, estrés, depresión y miedo debido al aislamiento y la incertidumbre económica. Familias enteras debieron adaptarse al teletrabajo, educación virtual y nuevos roles dentro del hogar.
+        </p>
+
+        <p>
+            Además, la pandemia aceleró el comercio electrónico y los servicios digitales. Millones de personas comenzaron a utilizar plataformas de compras, consultas médicas en línea, pagos electrónicos y educación virtual, transformando definitivamente la vida moderna.
+        </p>
+
+        <p>
+            El desarrollo rápido de vacunas y la cooperación científica internacional demostraron la importancia de la ciencia para enfrentar crisis globales. Este avance marcó un antes y un después en la investigación biomédica.
+        </p>
+        <figure>
+                <img src="img/intro.jpeg" alt="Casos de COVID en Guayaquil">
+                <figcaption>Casos recientes reportados en la ciudad.</figcaption>
+            </figure>
+    </section>
+
+    <section id="Noticias">
+        <h2>Noticias</h2>
+
+        <article>
+            <h3>Aumentan los casos de COVID-19</h3>
+            <p>
+                En Guayaquil, varios consultorios privados reportan un aumento de casos de COVID-19. Los síntomas más comunes incluyen tos seca prolongada, cansancio extremo y, en algunos casos, hospitalización.
+            </p>
+
+            <p>
+                Hospitales y centros de salud han registrado un incremento en consultas respiratorias, especialmente en adultos mayores y personas con enfermedades crónicas. Los expertos afirman que esta nueva ola estaría relacionada con variantes más contagiosas y la disminución de la inmunidad.
+            </p>
+
+            <p>
+                El Ministerio de Salud anunció una nueva campaña de vacunación para grupos vulnerables. Aunque los cuadros graves han disminuido, recomiendan mantener medidas básicas de prevención como lavado de manos, ventilación y uso de mascarillas en zonas concurridas.
+            </p>
+
+            <p>
+                Algunos colegios y empresas reportan ausentismo por síntomas gripales similares al COVID-19, lo que ha llevado a reforzar protocolos de bioseguridad para evitar brotes internos.
+            </p>
+
+            <figure>
+                <img src="img/noticia.png" alt="Casos de COVID en Guayaquil">
+                <figcaption>Casos recientes reportados en la ciudad.</figcaption>
+            </figure>
+        </article>
+    </section>
+
+    <section id="Mortandad">
+        <h2>Mortandad</h2>
+
+        <article>
+            <h3>Muertes durante el COVID-19</h3>
+            <p>
+                El COVID-19 ha causado casi 15 millones de muertes en el mundo, según la Organización Mundial de la Salud (OMS), incluyendo fallecimientos directos e indirectos relacionados con la pandemia.
+            </p>
+
+            <p>
+                Las cifras mostraron variaciones significativas según la región y el nivel de desarrollo de cada país. En naciones con sistemas de salud sólidos, la mortalidad fue menor; sin embargo, en regiones con menor acceso a recursos médicos, los fallecimientos fueron mucho más altos.
+            </p>
+
+            <p>
+                Los adultos mayores, personas con enfermedades respiratorias, cardiovasculares o diabetes fueron los más afectados, aunque también se registraron complicaciones graves en jóvenes sin patologías previas durante variantes más agresivas como Delta.
+            </p>
+
+            <p>
+                La saturación hospitalaria fue un factor crítico. En muchos lugares, los hospitales llegaron a su capacidad máxima, lo que provocó retrasos en tratamientos de otras enfermedades y aumentó las muertes indirectas.
+            </p>
+
+            <p>
+                Durante el año 2021 se registraron 104,513 decesos por todas las causas, con un exceso de 35,353 muertes respecto al promedio entre 2015 y 2019. En 2022 se contabilizaron 26,974 fallecimientos hasta abril.
+            </p>
+
+            <figure>
+                <img src="img/covid mortandad.jpg" alt="Impacto del COVID-19 en la mortalidad">
+                <figcaption>Cifras estimadas por la OMS.</figcaption>
+            </figure>
+        </article>
+    </section>
+</main>
+
+<footer>
+    © 2025 Impacto del COVID-19 — Página informativa
+</footer>
+
+<script>
+    function mostrar(id) {
+        document.querySelectorAll("section").forEach(sec => {
+            sec.classList.remove("active");
+        });
+        document.getElementById(id).classList.add("active");
+        window.scrollTo(0, 0);
+    }
+</script>
+
+</body>
+</html>
